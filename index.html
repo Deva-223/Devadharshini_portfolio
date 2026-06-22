@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devadharshini | Frontend Developer</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Devadharshini – Frontend Developer, Web Developer, and Junior Software Developer based in Tamil Nadu, India. Building modern, responsive, and user-friendly web experiences." />
+  <meta name="keywords"
+    content="Frontend Developer, Web Developer, Junior Software Developer, HTML, CSS, Bootstrap, JavaScript, Tamil Nadu, India, Portfolio" />
+  <meta name="author" content="Devadharshini" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="Devadharshini | Frontend Developer Portfolio" />
+  <meta property="og:description" content="Building modern, responsive, and user-friendly web experiences." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://devadharshini.dev" />
+  <meta property="og:image" content="assets/og-image.jpg" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Devadharshini",
+    "jobTitle": "Frontend Developer",
+    "address": { "@type": "PostalAddress", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
+    "url": "https://devadharshini.dev",
+    "sameAs": [
+      "https://github.com/yourusername",
+      "https://www.linkedin.com/in/devadharshini-chandramohan"
+    ]
+  }
+  </script>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ==================== LOADING SCREEN ==================== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <span class="loader-text">Initializing...</span>
+    </div>
+  </div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <span class="brand-bracket">&lt;</span>Deva<span class="brand-accent">/</span><span
+          class="brand-bracket">&gt;</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="toggler-icon"><i class="bi bi-grid-3x3-gap-fill"></i></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+       <ul class="navbar-nav ms-auto gap-1">
+  <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+  <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+  <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+  <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+  <li class="nav-item"><a class="nav-link" href="#resume">Resume</a></li>
+  <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section id="home" class="hero-section d-flex align-items-center">
+    <div class="hero-bg-effect"></div>
+    <div class="hero-grid"></div>
+    <div class="container hero-content position-relative">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <p class="hero-greeting reveal-up">Hello, I'm</p>
+          <h1 class="hero-name reveal-up">Devadharshini</h1>
+          <div class="hero-role-wrapper reveal-up">
+            <span class="hero-role-prefix">—&nbsp;</span>
+            <span id="typingText" class="hero-role-typed"></span>
+            <span class="cursor">|</span>
+          </div>
+          <p class="hero-tagline reveal-up">Building modern, responsive, and user-friendly web experiences.</p>
+          <div class="hero-btns d-flex flex-wrap gap-3 reveal-up">
+            <a href="#projects" class="btn btn-glow">View Projects</a>
+            <a href="assets/resume.pdf" download class="btn btn-outline-glow">
+              <i class="bi bi-download me-2"></i>Download Resume
+            </a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+          <div class="hero-socials d-flex gap-3 mt-4 reveal-up">
+            <a href="https://github.com/yourusername" target="_blank" class="social-icon" aria-label="GitHub"><i
+                class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/devadharshini-chandramohan" target="_blank" class="social-icon" aria-label="LinkedIn"><i
+                class="bi bi-linkedin"></i></a>
+            <a href="https://wa.me/6369134393" target="_blank" class="social-icon" aria-label="WhatsApp"><i
+                class="bi bi-whatsapp"></i></a>
+            <a href="mailto:deva2232000@gmail.com" class="social-icon" aria-label="Email"><i
+                class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-5 d-flex justify-content-center mt-5 mt-lg-0">
+          <div class="hero-photo-wrapper reveal-up">
+            <div class="photo-ring-outer"></div>
+            <div class="photo-ring-inner"></div>
+            <!-- Replace src with your photo path -->
+            <img src="assets/profile.jpg" alt="Devadharshini" class="hero-photo"
+              onerror="this.src='https://placehold.co/300x300/111111/00E5FF?text=Deva'" />
+            <div class="photo-badge">
+              <i class="bi bi-code-slash me-1"></i>Open to Work
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="section-header text-center mb-5 reveal-up">
+        <span class="section-eyebrow">Who I Am</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+      </div>
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5 reveal-left">
+          <div class="about-photo-card">
+            <img src="assets/profile.jpg" alt="Devadharshini" class="about-photo"
+              onerror="this.src='https://placehold.co/400x480/111111/00E5FF?text=Devadharshini'" />
+            <div class="about-photo-overlay"></div>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal-right">
+          <div class="career-badge mb-3">
+            <i class="bi bi-stars me-2"></i>Career Transitioning Developer
+          </div>
+          <h3 class="about-heading">From Non-IT to Web Dev — <span class="accent">My Journey</span></h3>
+          <p class="about-text">I'm a BCA graduate making a purposeful transition from a Non-IT background into Software
+            Development. My prior professional experience shaped strong communication, problem-solving, analytical
+            thinking, teamwork, reporting, quality assurance, and business process management skills — all of which now
+            fuel my approach to building software.</p>
+          <p class="about-text">Currently, I'm focused on learning and building real-world web applications using
+            <strong>HTML, CSS, Bootstrap, and JavaScript</strong>. Every project I build is a step forward.</p>
+          <p class="about-text">I'm actively seeking opportunities as a <strong>Frontend Developer</strong>, <strong>Web
+              Developer</strong>, or <strong>Junior Software Developer</strong> where I can contribute, grow, and make
+            an impact.</p>
+          <div class="about-info-grid mt-4">
+            <div class="info-item"><span class="info-label">Location</span><span class="info-value"><i
+                  class="bi bi-geo-alt-fill me-1 accent"></i>Tamil Nadu, India</span></div>
+            <div class="info-item"><span class="info-label">Degree</span><span class="info-value">BCA Graduate</span>
+            </div>
+            <div class="info-item"><span class="info-label">Availability</span><span class="info-value"><span
+                  class="status-dot"></span>Open to Work</span></div>
+            <div class="info-item"><span class="info-label">Focus</span><span class="info-value">Frontend
+                Development</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section id="skills" class="section-pad section-dark">
+    <div class="container">
+      <div class="section-header text-center mb-5 reveal-up">
+        <span class="section-eyebrow">What I Know</span>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+      </div>
+      <div class="row g-4">
+        <!-- Frontend -->
+        <div class="col-md-6 col-lg-3 reveal-up">
+          <div class="skill-card">
+            <div class="skill-card-icon"><i class="bi bi-code-slash"></i></div>
+            <h5 class="skill-card-title">Frontend</h5>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1"><span>HTML5</span><span>90%</span></div>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1"><span>CSS3</span><span>85%</span></div>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="85"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1"><span>Bootstrap 5</span><span>80%</span></div>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="80"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1"><span>JavaScript</span><span>70%</span></div>
+                <div class="skill-bar">
+                  <div class="skill-fill" data-width="70"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Tools -->
+        <div class="col-md-6 col-lg-3 reveal-up" style="animation-delay:.1s">
+          <div class="skill-card">
+            <div class="skill-card-icon" style="color:var(--purple)"><i class="bi bi-tools"></i></div>
+            <h5 class="skill-card-title">Tools</h5>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1"><span>Git</span><span>75%</span></div>
+                <div class="skill-bar">
+                  <div class="skill-fill purple" data-width="75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1"><span>GitHub</span><span>75%</span></div>
+                <div class="skill-bar">
+                  <div class="skill-fill purple" data-width="75"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between mb-1"><span>VS Code</span><span>85%</span></div>
+                <div class="skill-bar">
+                  <div class="skill-fill purple" data-width="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Design -->
+        <div class="col-md-6 col-lg-3 reveal-up" style="animation-delay:.2s">
+          <div class="skill-card">
+            <div class="skill-card-icon" style="color:#F59E0B"><i class="bi bi-palette2"></i></div>
+            <h5 class="skill-card-title">Design</h5>
+            <div class="skill-tags mt-3">
+              <span class="skill-tag yellow">Canva Poster Design</span>
+              <span class="skill-tag yellow">UI Design Fundamentals</span>
+            </div>
+          </div>
+        </div>
+        <!-- Professional -->
+        <div class="col-md-6 col-lg-3 reveal-up" style="animation-delay:.3s">
+          <div class="skill-card">
+            <div class="skill-card-icon" style="color:#10B981"><i class="bi bi-person-check-fill"></i></div>
+            <h5 class="skill-card-title">Professional</h5>
+            <div class="skill-tags mt-3">
+              <span class="skill-tag green">Communication</span>
+              <span class="skill-tag green">Teamwork</span>
+              <span class="skill-tag green">Problem Solving</span>
+              <span class="skill-tag green">Adaptability</span>
+              <span class="skill-tag green">Time Management</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS ==================== -->
+  <section id="projects" class="section-pad">
+    <div class="container">
+      <div class="section-header text-center mb-5 reveal-up">
+        <span class="section-eyebrow">What I've Built</span>
+        <h2 class="section-title">My <span class="accent">Projects</span></h2>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <!-- Project 1 -->
+        <div class="col-md-6 col-lg-5 reveal-up">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-img-placeholder">
+                <i class="bi bi-check2-square"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm btn-glow" target="_blank">Live Demo</a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags mb-2">
+                <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">Bootstrap</span><span
+                  class="ptag">JS</span>
+              </div>
+              <h5 class="project-title">Todo List Application</h5>
+              <p class="project-desc">A responsive task management app featuring add, edit, delete, mark-complete, and
+                local storage persistence — all in vanilla JavaScript.</p>
+              <ul class="project-features">
+                <li><i class="bi bi-check-circle-fill me-2"></i>Add & Edit Tasks</li>
+                <li><i class="bi bi-check-circle-fill me-2"></i>Delete & Mark Complete</li>
+                <li><i class="bi bi-check-circle-fill me-2"></i>Local Storage Support</li>
+              </ul>
+              <div class="project-links d-flex gap-2 mt-3">
+                <a href="#" class="btn btn-glow btn-sm" target="_blank"><i class="bi bi-play-fill me-1"></i>Live
+                  Demo</a>
+                <a href="#" class="btn btn-outline-glow btn-sm" target="_blank"><i
+                    class="bi bi-github me-1"></i>GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Coming Soon Card -->
+        <div class="col-md-6 col-lg-5 reveal-up" style="animation-delay:.15s">
+          <div
+            class="project-card coming-soon-card d-flex flex-column align-items-center justify-content-center text-center p-5">
+            <div class="coming-soon-icon"><i class="bi bi-rocket-takeoff-fill"></i></div>
+            <h5 class="mt-3">More Coming Soon</h5>
+            <p class="text-muted mt-2">More exciting projects are currently under development and will be added soon.
+            </p>
+            <div class="coming-soon-dots mt-3">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE TIMELINE ==================== -->
+  <section id="experience" class="section-pad section-dark">
+    <div class="container">
+      <div class="section-header text-center mb-5 reveal-up">
+        <span class="section-eyebrow">Career Path</span>
+        <h2 class="section-title">My <span class="accent">Experience</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot accent-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-badge current">Current</span>
+            <h5>Junior Software Developer Training</h5>
+            <p class="timeline-org"><i class="bi bi-mortarboard-fill me-2"></i>Self-Directed Learning</p>
+            <p class="timeline-desc">Focused learning on HTML, CSS, Bootstrap, and JavaScript. Building real-world
+              projects to develop practical frontend development skills.</p>
+            <div class="timeline-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item right reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <h5>Lead Generation Executive</h5>
+            <p class="timeline-org"><i class="bi bi-building me-2"></i>Previous Employer</p>
+            <p class="timeline-desc">Managed end-to-end lead generation pipelines, developed strong communication
+              skills, and refined analytical thinking for business growth.</p>
+            <div class="timeline-tags"><span>Communication</span><span>Analytics</span><span>CRM</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <h5>Business Process Outsourcing Executive</h5>
+            <p class="timeline-org"><i class="bi bi-diagram-3-fill me-2"></i>BPO Organization</p>
+            <p class="timeline-desc">Handled complex business processes, ensured SLA adherence, and delivered quality
+              output while working within cross-functional teams.</p>
+            <div class="timeline-tags"><span>Process Management</span><span>SLA</span><span>Teamwork</span></div>
+          </div>
+        </div>
+        <div class="timeline-item right reveal-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <h5>Video Analyst</h5>
+            <p class="timeline-org"><i class="bi bi-camera-video-fill me-2"></i>Media/Tech Company</p>
+            <p class="timeline-desc">Reviewed and analyzed video content, applied quality guidelines, and contributed to
+              content moderation and accuracy workflows.</p>
+            <div class="timeline-tags"><span>Analysis</span><span>Quality Control</span><span>Attention to Detail</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <h5>Process Associate & QC Head</h5>
+            <p class="timeline-org"><i class="bi bi-shield-check-fill me-2"></i>Operations Division</p>
+            <p class="timeline-desc">Led quality control initiatives, managed process documentation, onboarded team
+              members, and drove improvements in reporting and accuracy standards.</p>
+            <div class="timeline-tags"><span>QA/QC</span><span>Leadership</span><span>Reporting</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section id="services" class="section-pad">
+    <div class="container">
+      <div class="section-header text-center mb-5 reveal-up">
+        <span class="section-eyebrow">What I Offer</span>
+        <h2 class="section-title">My <span class="accent">Services</span></h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-4 reveal-up">
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-laptop-fill"></i></div>
+            <h5>Frontend Website Development</h5>
+            <p>Clean, fast, and functional websites built with HTML, CSS, Bootstrap, and JavaScript tailored to your
+              needs.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 reveal-up" style="animation-delay:.1s">
+          <div class="service-card">
+            <div class="service-icon" style="color:var(--purple)"><i class="bi bi-phone-fill"></i></div>
+            <h5>Responsive Web Design</h5>
+            <p>Mobile-first, fully responsive layouts that look great on every screen — phones, tablets, and desktops.
+            </p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 reveal-up" style="animation-delay:.2s">
+          <div class="service-card">
+            <div class="service-icon" style="color:#F59E0B"><i class="bi bi-person-vcard-fill"></i></div>
+            <h5>Portfolio Website Development</h5>
+            <p>Professionally crafted personal portfolios that make a strong first impression with recruiters and
+              clients.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 reveal-up" style="animation-delay:.05s">
+          <div class="service-card">
+            <div class="service-icon" style="color:#10B981"><i class="bi bi-megaphone-fill"></i></div>
+            <h5>Landing Page Development</h5>
+            <p>High-converting, visually compelling landing pages designed to capture attention and drive action.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-4 reveal-up" style="animation-delay:.15s">
+          <div class="service-card">
+            <div class="service-icon" style="color:#EC4899"><i class="bi bi-image-fill"></i></div>
+            <h5>Canva Poster Design</h5>
+            <p>Creative, eye-catching digital posters, banners, and social media visuals designed in Canva.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACHIEVEMENTS / STATS ==================== -->
+  <section id="achievements" class="section-pad section-dark">
+    <div class="container">
+      <div class="section-header text-center mb-5 reveal-up">
+        <span class="section-eyebrow">By the Numbers</span>
+        <h2 class="section-title">My <span class="accent">Achievements</span></h2>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-6 col-md-3 reveal-up">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="bi bi-folder-check-fill"></i></div>
+            <div class="stat-number" data-target="5">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal-up" style="animation-delay:.1s">
+          <div class="stat-card">
+            <div class="stat-icon" style="color:var(--purple)"><i class="bi bi-cpu-fill"></i></div>
+            <div class="stat-number" data-target="8">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Technologies Learned</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal-up" style="animation-delay:.2s">
+          <div class="stat-card">
+            <div class="stat-icon" style="color:#F59E0B"><i class="bi bi-trophy-fill"></i></div>
+            <div class="stat-number" data-target="3">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Training Programs</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 reveal-up" style="animation-delay:.3s">
+          <div class="stat-card">
+            <div class="stat-icon" style="color:#10B981"><i class="bi bi-clock-fill"></i></div>
+            <div class="stat-number" data-target="500">0</div>
+            <div class="stat-plus">+</div>
+            <div class="stat-label">Learning Hours</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RESUME ==================== -->
+  <section id="resume" class="section-pad">
+    <div class="container">
+      <div class="section-header text-center mb-5 reveal-up">
+        <span class="section-eyebrow">My CV</span>
+        <h2 class="section-title">My <span class="accent">Resume</span></h2>
+      </div>
+      <div class="resume-wrapper reveal-up">
+        <div class="resume-actions d-flex flex-wrap justify-content-center gap-3 mb-4">
+          <!-- Replace href with your actual resume PDF path -->
+          <a href="C:\Users\ELCOT\Desktop\Deva\C.Devadharshini-CV.pdf" download="Devadharshini_Resume.pdf"
+            class="btn btn-glow">
+            <i class="bi bi-download me-2"></i>Download Resume
+          </a>
+          <a href="assets/resume.pdf" target="_blank" class="btn btn-outline-glow">
+            <i class="bi bi-box-arrow-up-right me-2"></i>Open in New Tab
+          </a>
+        </div>
+        <div class="resume-preview-box">
+          <!-- Replace src with your actual resume PDF path -->
+          <iframe src="assets/resume.pdf" class="resume-iframe" title="Resume Preview">
+            <div class="resume-placeholder">
+              <i class="bi bi-file-earmark-pdf-fill"></i>
+              <p>PDF Preview not available in this browser.<br>Please use the download button above.</p>
+            </div>
+          </iframe>
+          <div class="resume-placeholder-overlay" id="resumePlaceholder">
+            <i class="bi bi-file-earmark-person-fill"></i>
+            <h5>Resume Preview</h5>
+            <p>Replace <code>assets/resume.pdf</code> with your actual resume file to enable the preview.</p>
+            <a href="assets/resume.pdf" download class="btn btn-glow mt-2"><i
+                class="bi bi-download me-2"></i>Download</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="contact" class="section-pad section-dark">
+    <div class="container">
+      <div class="section-header text-center mb-5 reveal-up">
+        <span class="section-eyebrow">Get In Touch</span>
+        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+      </div>
+      <div class="row g-5">
+        <div class="col-lg-5 reveal-left">
+          <h4 class="mb-3">Let's work together.</h4>
+          <p class="text-gray">I'm currently open to Frontend Developer, Web Developer, and Junior Software Developer
+            roles. Feel free to reach out — I'd love to connect.</p>
+          <div class="contact-info-list mt-4">
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+              <div><strong>Location</strong><br /><span class="color: #d1d5db">Tamil Nadu, India</span></div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="bi bi-envelope-fill"></i></div>
+              <div><strong>Email</strong><br /><a href="mailto:deva2232000@gmail.com"
+                  class="accent-link">deva2232000@gmail.com</a></div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="bi bi-whatsapp"></i></div>
+              <div><strong>WhatsApp</strong><br /><a href="https://wa.me/6369134393" class="accent-link"
+                  target="_blank">91 6369134393</a></div>
+            </div>
+          </div>
+          <div class="d-flex gap-3 mt-4">
+            <a href="https://github.com/yourusername" class="social-icon" target="_blank" aria-label="GitHub"><i
+                class="bi bi-github"></i></a>
+            <a href="https://www.linkedin.com/in/devadharshini-chandramohan" class="social-icon" target="_blank" aria-label="LinkedIn"><i
+                class="bi bi-linkedin"></i></a>
+            <a href="https://wa.me/6369134393" class="social-icon" target="_blank" aria-label="WhatsApp"><i
+                class="bi bi-whatsapp"></i></a>
+            <a href="mailto:deva2232000@gmail.com" class="social-icon" aria-label="Email"><i
+                class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal-right">
+          <div class="contact-form-card">
+            <div id="formSuccess" class="form-success-msg d-none">
+              <i class="bi bi-check-circle-fill me-2"></i>Message sent! I'll get back to you soon.
+            </div>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label class="form-label">Your Name</label>
+                <input type="text" id="cName" class="form-control custom-input" placeholder="John Smith" />
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label">Email Address</label>
+                <input type="email" id="cEmail" class="form-control custom-input" placeholder="example@gmail.com" />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Subject</label>
+                <input type="text" id="cSubject" class="form-control custom-input"
+                  placeholder="Job Opportunity — Frontend Developer" />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Message</label>
+                <textarea id="cMessage" class="form-control custom-input" rows="5"
+                  placeholder="Hello Devadharshini, I'd like to connect..."></textarea>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-glow w-100" onclick="sendMessage()">
+                  <i class="bi bi-whatsapp me-2"></i>
+                  Send Message
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+        <a class="navbar-brand" href="#home">
+          <span class="brand-bracket">&lt;</span>Deva<span class="brand-accent">/</span><span
+            class="brand-bracket">&gt;</span>
+        </a>
+        <p class="footer-tagline">Building modern, responsive, and user-friendly web experiences.</p>
+        <div class="d-flex gap-3">
+          <a href="https://github.com/yourusername" class="social-icon sm" target="_blank"><i
+              class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/devadharshini-chandramohan" class="social-icon sm" target="_blank"><i
+              class="bi bi-linkedin"></i></a>
+          <a href="https://wa.me/6369134393" class="social-icon sm" target="_blank"><i class="bi bi-whatsapp"></i></a>
+          <a href="mailto:deva2232000@gmail.com" class="social-icon sm"><i class="bi bi-envelope-fill"></i></a>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <p class="footer-copy text-center">© 2025 Devadharshini. Designed & Developed with <span class="accent">♥</span>
+        in Tamil Nadu, India.</p>
+    </div>
+  </footer>
+
+  <!-- Back To Top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+
+</html>
